@@ -1,0 +1,47 @@
+{
+  "clients": [
+    {
+      "id": "1",
+      "nom": "Ulrich K",
+      "adresse": "Quartier Kokrenou, Yamoussoukro",
+      "tel": "0799147021"
+    },
+    {
+      "id": "2",
+      "nom": "Kouassi Kouadio",
+      "adresse": "Rue des Jardins, Abidjan Cocody",
+      "tel": "0140258963"
+    },
+    {
+      "id": "3",
+      "nom": "Yao Serge",
+      "adresse": "Avenue Houphouët-Boigny, Bouaké",
+      "tel": "0503271984"
+    },
+    {
+      "id": "4",
+      "nom": "N'Guessan Grâce",
+      "adresse": "Quartier Habitat, Daloa",
+      "tel": "0709845126"
+    },
+    {
+      "id": "5",
+      "nom": "Amani Prisca",
+      "adresse": "Zone Résidentielle, Yamoussoukro",
+      "tel": "0179654832"
+    },
+    {
+      "id": "6",
+      "nom": "Adjoua Mariam",
+      "adresse": "Rue du Commerce, Abidjan Plateau",
+      "tel": "0620497158"
+    },
+    {
+      "nom": "Salomon",
+      "adresse": "Yamoussoukro kami",
+      "tel": "0565588278",
+      "id": "4zGkHd_0les"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
